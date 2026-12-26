@@ -1,0 +1,81 @@
+/* Part two uses the same type scale and palette as the interactive lab. */
+#intro .duo-actions{display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.duo-actions .cta,.duo-next{white-space:nowrap}
+.duo-actions small,.duo-next small,.duo-list time{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.91em;letter-spacing:-.035em}
+.duo-actions .cta{height:56px;padding:0 21px}
+.duo-next{height:56px;display:inline-flex;justify-content:center;align-items:center;gap:12px;background:linear-gradient(96deg,#7b98ef13,#c3c7ff0b);color:#e7ecff;border:1px solid #c7d5ff45;border-radius:40px;padding:0 21px;font-size:15px;font-weight:600;transition:background .3s,transform .3s,border-color .3s}
+.duo-next:hover{background:#859fee26;border-color:#a1b9ff9e;transform:translateY(-3px)}
+.duo-next small{color:#aecaff;font-weight:500}
+.duo-next svg{width:16px;height:16px}
+.duo-links{display:flex;align-items:center;gap:20px;margin-top:18px;color:#b5c3dd;animation-delay:.23s!important}
+.duo-links a{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;padding:6px 0;letter-spacing:.015em;color:inherit}
+.duo-links a:hover,.duo-list button:hover time{color:#f5f8ff}
+.duo-links svg{width:14px;height:14px}
+.duo-links a+a::before{content:"";width:1px;height:13px;margin-right:10px;background:#708bb476}
+#duo-note{margin:0 auto clamp(56px,8vw,112px);scroll-margin:110px;position:relative;display:grid;grid-template-columns:43% 1fr;gap:8%;align-items:center;padding:clamp(34px,4.9vw,84px);border:1px solid #c3d3ff29;border-radius:30px;background:radial-gradient(ellipse at 0% 0%,#34437652,transparent 63%),linear-gradient(125deg,#101422,#0b0d15);isolation:isolate}
+#duo-note h3{font-size:clamp(26px,3.35vw,56px);line-height:1.18;letter-spacing:-.03em;margin:28px 0 22px;color:#f5f7ff}
+#duo-note em{font-style:normal;color:var(--g)}
+#duo-note p{font-size:clamp(15px,1.22vw,19px);line-height:1.88;color:#b7c0d6;margin:0;max-width:31em}
+#duo-note .duo-links{flex-wrap:wrap;gap:10px 24px;margin-top:28px}
+#duo-note .duo-links a,#duo-note .duo-links button{font-size:14px;gap:6px;color:var(--g);margin:0;padding:5px 0;border:none}
+.duo-list{display:grid;width:100%;min-width:0}
+.duo-list button{width:100%;background:transparent;display:grid;align-items:center;grid-template-columns:max-content minmax(0,1fr) max-content;text-align:left;font-size:clamp(16px,1.35vw,22px);color:#f5f7ff;font-weight:550;gap:clamp(12px,1.6vw,26px);padding:16px 0;border-block-end:1px solid #94baff29}
+.duo-list button:first-child{border-block-start:1px solid #94baff29}
+.duo-list button:hover{color:var(--g)}
+.duo-list time{color:#a8bfe8;font-size:.8em}
+.duo-list svg{width:1.35em;height:1.35em;padding:.31em;border-radius:50%;background:#accfff1f;color:#99c7ff;transition:background .22s,color .22s}
+.duo-list button:hover svg{color:#090d1a;background:#aaccff}
+.duo-download{display:inline-flex;font-weight:500;align-items:center;color:#b7c9ea;font-size:14px;gap:5px}
+.duo-download svg{width:16px;height:16px}
+#movieFallback .duo-download{margin-top:20px}
+.duo-download:hover{color:white}
+#duo-note button:focus-visible,.duo-next:focus-visible,.duo-links a:focus-visible{outline:2px solid #afd1ff;outline-offset:4px}
+#watchTools:not([hidden]){gap:14px}
+#watchTools select{min-width:min(190px,100%)}
+#watchTools .duo-download,#watchTools button{font-size:14px}
+#watchTools optgroup{background:#222942;color:var(--g)}
+#watchTools option{background:#111522;color:#eeefff}
+@media(max-width:1100px){
+ #intro .duo-actions{gap:10px}
+ #intro .duo-actions .cta,.duo-next{padding:0 17px;gap:8px;height:51px;min-height:51px;font-size:14px}
+ .duo-next small{display:none}
+ #duo-note{gap:6%;padding:36px}
+ #duo-note .duo-links{gap:8px 16px}
+}
+@media(min-width:721px) and (max-width:850px){
+ #intro .duo-actions .cta,.duo-next{padding:0 14px;font-size:13px;gap:6px}
+ #intro .duo-actions svg{width:14px}
+ #intro .duo-links{gap:11px}
+ #intro .duo-links a{font-size:13px}
+}
+@media(max-width:760px){
+ #duo-note{display:grid;grid-template-columns:100%;gap:28px;padding:26px 24px 22px;border-radius:22px;scroll-margin:75px}
+ #duo-note .duo-links{margin-top:18px}
+ #duo-note h3{margin:18px 0;font-size:min(8.7vw,45px)}
+ #duo-note .kicker{font-size:11px}
+ .duo-list button{font-size:15px;padding:15px 0;gap:15px}
+ #watchTools:not([hidden]){gap:12px;padding:13px}
+ #watchTools .duo-download,#watchTools button{font-size:13px}
+ #watchTools select{flex-basis:100%}
+}
+@media(max-width:720px){
+ #intro .duo-actions{margin-top:21px}
+ #intro .duo-links{margin-top:11px;gap:18px}
+ #intro .duo-links a{font-size:13px}
+ #object{margin-top:30px}
+}
+@media(max-width:405px){
+ #intro .duo-actions .cta,.duo-next{font-size:13px;padding:0 13px;gap:7px;min-height:46px;height:46px}
+ #intro .duo-actions svg{width:13px}
+ #intro .duo-links{gap:12px}
+ #intro .duo-links a{font-size:12px}
+ #duo-note{padding-inline:19px}
+ #duo-note .duo-links{gap:7px 13px}
+ #duo-note .duo-links a,#duo-note .duo-links button{font-size:13px}
+ #watchTools .duo-download,#watchTools button{font-size:12px}
+ #watchTools .duo-download svg{display:none}
+ #watchTools:not([hidden]){gap:10px 5px;padding:12px 9px}
+}
+@media(max-width:345px){#intro .duo-next svg{display:none}#intro .duo-actions .cta{gap:5px;padding:0 11px}#duo-note h3{font-size:28px}}
+.showing #duo-note{display:none!important}
+@media print{#duo-note,#watchTools,.duo-actions,.duo-links{display:none}}

@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07080d">
+<meta name="description" content="跟着 AI 从马赛克里找回两行字。试换一个字，看看哪一格先变，再听它讲这组实验怎样变成互动网页和影片。">
+<link rel="canonical" href="https://jazzwind.github.io/beneath-the-mosaic/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://jazzwind.github.io/beneath-the-mosaic/">
+<meta property="og:title" content="马赛克下，还有字吗？">
+<meta property="og:description" content="跟着 AI 从马赛克里找回两行字。试换一个字，看看哪一格先变，再听它讲这组实验怎样变成互动网页和影片。">
+<meta property="og:image" content="https://jazzwind.github.io/beneath-the-mosaic/assets/cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="马赛克下，还有字吗？ · 双篇纪录短片">
+<meta name="twitter:card" content="summary_large_image">
+<title>马赛克下，还有字吗？ · 双篇版 · PIXEL TRACE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2307080d' width='32' height='32' rx='6'/%3E%3Cpath fill='%2389c7ff' d='M5 5H15V15H5ZM17 5H27V15H17ZM5 17H15V27H5ZM19 19H27V27H19Z'/%3E%3C/svg%3E">
+<style>{{styles}}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 34 34"><path fill="currentColor" d="M2 3h12v12H2zM2 18h12v12H2zM17 18h12v12H17z"/><path fill="currentColor" d="m20 1 12 2-2 12-12-2z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><rect x="9" y="9" width="6" height="6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M3.5 11a8.5 8.5 0 1 1 2.3 7M3.5 4.5V11H10"/></symbol>
+</defs></svg>
+<a class="skip" href="#origin">跳到原图</a>
+<header id="nav"><div class="nav-in wide">
+<a class="brand" href="#intro"><svg><use href="#mark"/></svg>PIXEL<span>TRACE</span></a>
+<nav id="links" aria-label="主要章节">
+<a href="#origin">原图</a><a href="#glyph">线索</a><a href="#compare">比对</a><a href="#reveal">揭晓</a><a href="#lens">图解</a><a href="#archive">档案</a>
+</nav>
+<div class="tools">
+<button id="motion" class="icon" aria-label="暂停动效" title="暂停动效"><span></span></button>
+<button id="showtime" class="read" title="进入 16 幕演示"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke-width="1"/></svg><span class="sceneCount">16 幕</span>演示</button>
+<button class="read" data-read="0">公开记录 <svg><use href="#out"/></svg></button>
+<button id="menu" class="icon" aria-controls="links" aria-expanded="false" aria-label="切换导航"><span></span></button>
+</div></div><div id="progress"></div></header>
+<main>
+<section id="intro" class="hero">
+<div class="wide stage">
+ <div class="hero-copy">
+ <div class="eyebrow"><i></i> AI 视觉实验 <span></span> 双篇纪录短片</div>
+ <h1>马赛克下，<br><em>还有字吗？</em></h1>
+ <p>只给 AI 一张打码的截图，它能猜对几个字？<br class="br">再听它讲讲，这个实验怎样拍成了影片。</p>
+ <div class="actions duo-actions"><button class="cta film-button" data-duo-play="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg>播放全片 <small>07:27</small></button><button id="duoSecond" class="duo-next" data-duo-play="15" aria-label="从 04:51 播放下篇制作手记"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg>下篇 · 制作手记 <small>04:51</small></button></div><div class="duo-links"><a href="#origin">探索原图 <svg aria-hidden="true"><use href="#down"/></svg></a><a href="#duo-note">下篇目录 <svg aria-hidden="true"><use href="#down"/></svg></a><a href="https://github.com/Jazzwind/beneath-the-mosaic" target="_blank" rel="noopener noreferrer">GitHub 项目 <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+ </div>
+ <div id="object" role="group" aria-label="从马赛克过渡到清晰示例文字，可手动拖动">
+   <div class="scan-strip"><span>示意动画　/　从色块到文字</span><span>单格　18 × 18 px</span></div>
+   <canvas id="scanCanvas" width="1260" height="648" aria-label="左侧是清晰的汉字，右侧是同一位置打码后的颜色"></canvas>
+   <div class="scan-control">
+     <label for="wipe">打码</label><input type="range" id="wipe" min="0" max="100" step="1" value="0" aria-label="拖动分界线，调整清晰文字占比"><span>原字</span>
+     <button id="scanReplay" class="quick"><svg><use href="#restart"/></svg>重播</button>
+   </div>
+   <div class="scan-hint">左右拖动分界线，看同一位置的色块与笔画</div>
+ </div>
+
+ <div class="stage-foot mono">
+  <a href="#origin" class="scroll"><span></span>SCROLL TO EXPLORE</a>
+  <div class="art-note">FIG. 00 <b>/</b> 从色块到文字 <span>· 拖动分界线</span></div>
+ </div>
+</div>
+</section>
+<section id="origin" class="chapter wide">
+ <div class="kicker">01 <span></span> ORIGINAL INPUT</div>
+ <div class="commission reveal">
+   <div>
+    <h2>只给图，<br>原文<em>先保密。</em></h2>
+    <p>作者自己写了一段话，给它打上马赛克。他把截图发给 AI，没透露主题，也没给备选项。答案要等 AI 交卷后，才由他本人核对。</p>
+    <div class="actions"><a class="textlink" href="#archive" id="jumpArchive">查看提示词节选 <svg><use href="#down"/></svg></a><button class="textlink" data-read="2">分工记录 <svg><use href="#out"/></svg></button></div>
+   </div>
+   <div class="exchange"><div class="kicker mutek">作者　/　提问原文</div><blockquote id="originalPrompt"></blockquote>
+    <div class="kicker">主助手　/　首条进度</div><blockquote id="firstReply"></blockquote>
+   </div>
+   <div class="team">
+    <div><span>01　主助手</span><strong>把猜测变成可测量的颜色</strong><p>把候选字重新排版、模拟打码，再拿两张图相同位置的颜色做比较。</p></div>
+    <div><span>02　版式助手</span><strong>先找字与字的间距</strong><p>长行有多处相似的空隙。它们可能是标点，可以用来检验整行的排法。</p></div>
+    <div><span>03　边缘助手</span><strong>找没被盖住的笔画</strong><p>逐像素查看打码边界。只要有一小截笔尖露出来，就能用它筛掉一些字。</p></div>
+   </div>
+ </div>
+ <div class="heading"><h2>看这张原图。</h2><p>每个像素的颜色可以用红、绿、蓝三个数表示，每个数从 0 到 255。这里的绿值 G，指中间那个数。截图背景是 RGB（53，210，141），绿值就是 210。</p></div>
+ <div class="plate reveal">
+ <div class="bar"><div><i></i> 原始截图 <span class="mono">1420 × 112</span></div>
+ <div class="seg" id="mode" aria-label="截图标注" role="group"><button aria-pressed="true">原图</button><button aria-pressed="false">网格</button><button aria-pressed="false">标点</button></div></div>
+ <div id="imageStage">
+ <div id="source"><img alt="用户给出的绿底马赛克图片，两行文字" width="1420" height="112" src="{{input}}"><canvas id="overlay" width="1420" height="112" aria-hidden="true"></canvas><div id="scan"></div></div>
+ <div id="ruler"></div>
+ </div>
+ <div class="slider"><label for="pos">沿第二行取样</label><input id="pos" type="range" min="1" max="76" value="12" step="1"><output id="coordinate" class="mono"></output></div>
+ <div class="sample"><div id="mags" aria-hidden="true"></div><div class="values mono" id="rgb"></div><p aria-live="polite" id="finding"></p></div>
+ </div>
+ <div class="below"><span>图 01　原图保留原始比例，取样位置可以移动。</span><a href="{{input}}" download="AI-原始输入.png">保存原图 <svg><use href="#save"/></svg></a></div>
+ <div id="inkTest" class="ink-demo reveal">
+   <div class="explainer"><div class="kicker mutek">先读懂一个色块　/　简化实验</div>
+    <h3>一格马赛克，<br><em>怎么来的？</em></h3>
+    <p>一种常见的打码方法，是把图像分成小方格。把一格里所有像素的红、绿、蓝分别取平均，再用算出的颜色填满整格。这里按原图的尺寸，一格有 18 × 18 个像素。</p>
+    <p>先只看绿色。把横线加粗，深色笔画像素就会变多，平均绿值随之降低。试试能否调到原图里这格的 189。数字可以相同，线条的位置和方向却未必一样。</p>
+    <div class="trace-actions"><button id="inksPlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button><button class="textlink" data-read="4">查看横画估算 <svg><use href="#out"/></svg></button></div>
+   </div>
+   <div class="ink-stage instrumentation">
+    <div class="kicker">18 × 18　/　324 个像素</div>
+    <div class="ink-preview">
+      <figure><canvas id="brush" width="324" height="324" aria-label="横画在324个像素中的覆盖范围"></canvas><figcaption>横画 <b id="coverage"></b></figcaption></figure>
+      <span>→</span><figure><div id="swatch"></div><figcaption>取平均 <b id="green"></b></figcaption></figure>
+      <span>≈</span><figure><div id="sample63"></div><figcaption>原图 <b>189</b></figcaption></figure>
+    </div>
+    <div class="slider"><label for="weight">横画粗细</label><input id="weight" type="range" min="0" max="9" step="1" value="3"><output class="mono" id="stroke"></output></div>
+    <div id="inkGuide"><div id="blendSteps"><span><i style="background:#35d28d"></i>背景 <b id="mixLight"></b> 点</span><span><i style="background:#0b160f"></i>笔画 <b id="mixDark"></b> 点</span><span><i id="mixDot"></i>绿值 <b id="mixG"></b></span></div><div id="mixMath"></div></div><div id="inkFinding" aria-live="polite"></div>
+    <div class="smallcap">简化演示中，笔画的绿值设为 22，背景为 210。平均值四舍五入。右边的原图取样点位于横坐标 63、纵坐标 64。</div>
+   </div>
+ </div>
+ <div id="marksTest" class="spacing reveal"><div><div class="kicker mutek">第一次修正</div><h3>先看标点，<br>再量<em>字距。</em></h3><p>长行有六处空隙。上格与背景同色，下格却偏暗，像是标点。再加上行尾的小点，一共有七处可以核对。切换两种字距，看看哪种排法能让七个小点都落在框内。</p><div class="trace-actions"><button id="marksPlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button><button class="textlink" data-read="3">展开标点位置表 <svg><use href="#out"/></svg></button></div></div>
+ <div><p>两位助手分头测量。三个笔尖相隔约 30 像素，但笔尖在各自字框里的位置不同。下图编号从左往右数，汉字和标点各占一位。08 表示前面有七个字。</p>
+ <div class="seg" id="widthMode" aria-label="字距假设" role="group"><button aria-pressed="true">30 px</button><button aria-pressed="false">28 px</button></div>
+ <div id="alignment"><span class="pinTitle">字位</span><span>试排字框</span><div id="pins"></div><div id="frames"></div></div><div class="below legend"><span>● 原图小点　□ 试排字框　橙色为错位</span><strong id="fits"></strong></div><p class="readout" id="frameFinding" aria-live="polite"></p></div></div>
+</section>
+<section id="glyph" class="chapter"><div class="wide">
+ <div class="kicker">02 <span></span> GLYPH SEARCH</div>
+ <div class="heading"><h2>一条线，<em>16</em> 个暗点。</h2><p>确定字距后，就能把边缘助手发现的暗点分到各个字框里。第二行打码从纵坐标 54 开始，往上移一行，前 216 列里有 16 个点比背景深。这些细节和 28 像素的微软雅黑笔画很接近。</p></div>
+ <div id="trace" class="reveal"><div class="mono">Y = 53 <span>× 216 PX</span></div><canvas id="traces" width="1080" height="40" aria-label="前216个点中有16个偏暗，分成六簇"></canvas></div>
+ <aside id="edgeReceipt"><div>当时的进度消息　/　节选</div><blockquote id="earliestClue"></blockquote><p>版式和边缘两项检查同时进行。这里先展示标点定位，再检验字形。开头的「第一」还只是一个猜想。</p></aside><div class="reveal" id="matchTest" role="region" aria-labelledby="matchTitle">
+ <div class="kicker mutek">第四个字　/　比对最上方一行</div>
+ <div class="heading"><h3 id="matchTitle">三处笔迹，<br>还有<em>二十五处空白。</em></h3>
+  <div><p>沿着图里第二行的上边缘，从横坐标 102 起取 28 个点。原图只在中间三处变暗。每换一个字，看看它的顶端能不能留下相同的痕迹。</p>
+  <button id="matchPlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button></div>
+ </div>
+ <div class="lens-panel"><div class="lens-inner">
+  <div class="match-body">
+   <div><div class="match-stage"><canvas width="560" height="620" id="sampleGlyph" role="img" aria-label="候选字的实际字形"></canvas><span>顶端取样</span></div>
+    <div class="match-control"><button class="icon" id="glyphPrev" aria-label="上一个字">←</button><strong id="matchCharacter"></strong><button class="icon" id="glyphNext" aria-label="下一个字">→</button></div></div>
+   <div>
+    <div class="maplabel">原图顶端<span>横坐标 102 至 129</span></div><div id="edgeActual" class="match-row"></div>
+    <div class="maplabel" id="testLabel">候选字顶端</div><div id="edgeSim" class="match-row"></div>
+    <div class="match-key"><i></i>白点标出笔迹 <b></b>橙框表示绿值差超过 1</div>
+    <div class="pair-score">28 处差值的绝对值之和<strong id="matchError"></strong></div>
+    <p id="matchStatus" aria-live="polite"></p>
+    <div class="match-control play-samples"><button id="matchRun" class="quick">播放对照</button><span id="matchIndex" class="mono"></span></div>
+   </div>
+  </div>
+  <div id="matchList" role="group" aria-label="抽样的二十五个字"></div>
+  <p class="pair-foot">原实验比较了 6,763 个汉字。这里抽取 25 个字重演比对，播放次序只用于演示。每格都用背景绿值减去该点绿值，再比较两排的差距。总差小于 4 才通过。</p>
+ </div></div>
+ <script id="searchData" type="application/json">{{searchData}}</script>
+</div>
+<div class="glyph-lab reveal">
+  <div class="glyph-view"><div class="reticle"></div><canvas width="560" height="620" id="letter" aria-label="候选字形的放大像素图"></canvas>
+  <span class="mono cap">DIRECTWRITE <i></i> 28 PX</span><span id="letterTag"></span></div>
+  <div class="glyph-txt">
+   <div class="seg" id="position" role="group" aria-label="第二行的位置"><button aria-pressed="false">第 1 字</button><button aria-pressed="true">第 4 字</button><button aria-pressed="false">第 5 字</button><button aria-pressed="false">第 7 字</button></div>
+   <div class="bigdata">6,763 <b>→</b> <em id="survivors">1</em></div>
+   <div class="smallcap">个汉字逐个比较　·　通过顶端筛选的候选</div>
+   <div id="hits" role="group" aria-label="查看通过筛选的不同字形"></div>
+   <div id="rim" class="mono"></div><p id="glyphText"></p>
+   <button class="textlink" data-read="5">查看字体和筛选过程 <svg><use href="#out"/></svg></button>
+  </div>
+ </div>
+ <div class="glyph-foot"><span>顶行比的是背景减去实测绿值的差，模拟值约为笔画灰度乘 0.63。完整笔画来自字体。</span><span>字库另含 5 个标点</span></div>
+<div class="reveal" id="edgeTest" role="region" aria-labelledby="edgeTitle">
+ <div class="kicker mutek">补充实验　/　回看第二行首字</div>
+ <div class="heading">
+  <h3 id="edgeTitle">都有竹字头，<br>该选<em>哪一个？</em></h3>
+  <div><p>首字顶端的两簇暗点留下了四个候选。下面是复盘时补做的对照。给这四个字分别打码，只看白框里的两格，哪个最像？</p>
+  <button id="edgePlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button></div>
+ </div>
+ <div class="lens-panel"><div class="lens-inner">
+  <div class="edge-layout">
+   <div>
+    <div id="edgeFrame"><svg role="img" viewBox="0 48 198 48" aria-label="第二行开头，框出首字左边上下两格"><image href="{{input}}" width="1420" height="112"/><rect x="18" y="54" width="18" height="36" fill="none" stroke="white" stroke-width=".8"/><path d="M18 72h18" stroke="white" stroke-width=".6"/></svg></div>
+    <div class="pair-caption"><span>第二行开头</span><span>横坐标 27，纵坐标 64、76</span></div>
+    <div id="edgeTabs" class="edge-tabs" role="group" aria-label="比较首字候选"></div>
+   </div>
+   <div>
+    <h4>开头试试「<em id="edgeLetter"></em>」。</h4>
+    <div id="edgeValues" class="pair-compare">
+     <div>原图绿值<div class="pair-table" id="edgeRaw"></div></div>
+     <div>模拟绿值<div class="pair-table" id="edgePredict"></div></div>
+     <div>相差多少<div class="pair-table" id="edgeDiff"></div></div>
+    </div>
+    <div class="pair-score">两处差值的绝对值之和 <strong id="edgeTotal"></strong></div>
+    <p id="edgeNote" aria-live="polite"></p>
+   </div>
+  </div>
+  <p class="pair-foot">这两格都落在第一个字的范围内，不会混进旁边字的笔画。能对上这两格，就有理由把这个字放回整句话，看看后面接什么才通顺。</p>
+ </div></div>
+</div>
+
+<div class="join-demo reveal">
+ <div class="explainer">
+  <div class="kicker mutek">从单字到词组</div>
+  <h3>一格颜色，<br>可能来自<em>两个字。</em></h3>
+  <p>「第」和「一」暂时能连起来，第四个字又很像「有」。第三个字试过天、周、局、段、场、眼、组。要区分它们，得把相邻的字一起放回去。</p>
+  <p>这里先拿「第一组有」做演示。字框宽 28 像素，色块宽 18 像素。移动亮框，看看选中的色块盖住了哪些字。</p>
+  <button class="textlink" data-read="6">查看最初的词组尝试 <svg><use href="#out"/></svg></button>
+ </div>
+ <div class="join-stage instrumentation">
+  <div class="maplabel">模拟字形 <span>每个字 28 像素</span></div>
+  <canvas id="joined" width="1120" height="370" aria-label="第一组有的模拟字形，每28像素一个字框"></canvas>
+  <div id="joinCells" role="group" aria-label="选择六列色块中的一列"></div>
+  <div class="below"><span>原图的两排色块　·　每格 18 像素</span><span id="joinCoord" class="mono"></span></div>
+  <div class="slider"><label for="joinPos">移动亮框</label><input type="range" id="joinPos" min="1" max="6" value="5"><output id="joinNo" class="mono"></output></div>
+  <p id="overlap" aria-live="polite"></p>
+ </div>
+</div>
+</div></section>
+<section id="compare" class="chapter wide">
+ <div class="kicker">03 <span></span> A / B TEST</div>
+ <div class="heading"><h2>换一个字，<br>色块会变多少？</h2><p>从「第一次」换到「第一组」，看哪一格会变。数字是绿值，下面的绿色短条演示深浅。蓝色和橙色用于标记误差，橙色表示相差超过 1。</p></div>
+ <div class="lab reveal">
+  <div id="samples" role="group" aria-label="比对片段"></div>
+  <div class="lab-in">
+   <div><div id="choices" role="group" aria-label="切换两种候选文字"></div>
+   <div id="largest" aria-live="polite"></div><p id="context"></p></div>
+   <div id="maps">
+   <div class="maplabel">原图 <span>绿值 G</span></div><div id="observed" class="map"></div>
+   <div class="maplabel" id="candidate"></div><div id="predicted" class="map"></div>
+   <div class="below"><span><i class="amber"></i> 相差超过 1</span><span>6 列 × 2 排 · 0–255</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="sequence">
+ <div class="seq-head"><div class="kicker mutek">句子逐段成形</div><h3>先读懂第二行，<br>再回到第一行。</h3>
+ <div id="typeset" aria-hidden="true"><span class="mono" id="seqNo">01 / 04</span><p id="partial"></p></div></div>
+ <div class="steps">
+ <article><b>01</b><h4>第一组有点吃力</h4><p>标点位置限制了每段的长度。开头的两簇笔迹和一横支持「第一」这个猜想。「有」把后面的「点」「吃」「力」连在一起。再比较「天、周、局、组」所在的整格，分组的场景才浮现。</p></article>
+ <article><b>02</b><h4>不过总体还好</h4><p>「不过还是可以」也通顺，但「还」「是」附近多格冲突。改成「总体」后，中间几格的深浅和句尾的低位句号一起对上了。</p></article>
+ <article><b>03</b><h4>找回第二组和第三组</h4><p>第二行右边，从「第三组」开头附近起，色块边界比原先预计的靠右约 2 像素。修正后，反复出现的「吃力」和「勉强」提供了交叉核对的机会。单凭局部数值，「帅」甚至一度排在「有」前面。</p></article>
+ <article><b>04</b><h4>最后回到第一行</h4><p>分组与吃力指向训练记录。版式助手找到了「高位下拉」。动作名后面会记什么？先在空格后试两位数字，再看看后面可能跟着什么。判断时按每个字符的实际宽度排版，逐字取整会让尾部错位。</p></article>
+ </div></div>
+<div class="trial reveal">
+ <div class="explainer">
+  <div class="kicker mutek">试错记录　/　点击切换</div>
+  <h3>一句话很顺，<br>也可能<em>猜错。</em></h3>
+  <div id="trialMode" class="seg" role="group" aria-label="试错案例"><button aria-pressed="true">换词</button><button aria-pressed="false">挪位置</button><button aria-pressed="false">试单位</button><button aria-pressed="false">补测</button></div>
+  <p id="trialProblem"></p><label id="phraseControl" hidden>选择替换方案<select id="phraseMode"></select></label>
+  <button class="textlink" id="trialRead" data-read="6">查看本轮依据 <svg><use href="#out"/></svg></button>
+ </div>
+ <div class="instrumentation" id="trialSheet">
+  <div class="kicker" id="trialType"></div><h4 id="trialHead"></h4><div id="trialVisual"></div><p id="trialOutcome" aria-live="polite"></p>
+ </div>
+</div>
+<div id="pairTest" class="reveal" role="region" aria-labelledby="pairTitle">
+ <div class="kicker">补做对照　/　第一行</div>
+ <div class="heading"><h3 id="pairTitle">高位下拉之后，<br>先填<em>哪两位？</em></h3>
+ <div><p>第二行反复说到分组和吃力。假设这是一份训练记录，先固定「高位下拉」和一个空格。只接两位数字，后面的字先留空。把 00 到 99 都试一遍。</p>
+ <button id="pairPlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button></div></div>
+ <div class="lens-panel">
+  <div class="lens-tabs" id="pairTabs" role="group" aria-label="选择第一行试验">
+   <button aria-pressed="true"><small>01</small>看第一列</button><button aria-pressed="false"><small>02</small>加第二列</button><button aria-pressed="false"><small>03</small>再试单位</button>
+  </div>
+  <div class="lens-inner">
+   <div class="pair-strip"><svg viewBox="0 0 396 54" role="img" aria-label="原图第一行放大"><image href="{{input}}" width="1420" height="112"/></svg><span id="pairWindow"></span></div>
+   <div class="pair-caption"><span>第一行局部</span><span id="pairWhere"></span></div>
+   <div id="pairDigits">
+     <div class="pair-tool">
+       <h4>选一组数字试试。</h4>
+       <div id="pairGrid" role="group" aria-label="从 00 到 99 选一个数字，用方向键移动"></div>
+       <div class="pair-caption"><span>蓝色为当前最低分</span><span>亮框为你的选择</span></div>
+     </div>
+     <div class="pair-result">
+       <h4>高位下拉 <em id="pairValue"></em></h4>
+       <div class="pair-compare"><div>原图绿值<div class="pair-table" id="pairRaw"></div></div><div>模拟绿值<div class="pair-table" id="pairGuess"></div></div></div>
+       <div class="pair-score">差值平方和 <strong id="pairScore"></strong></div>
+       <p id="pairNote" aria-live="polite"></p>
+       <p id="pairStats"></p>
+       <div id="pairBest" role="group" aria-label="快速对照"></div>
+     </div>
+   </div>
+   <div id="pairUnit" hidden>
+     <div>
+       <h4>95 后面，写单位吗？</h4>
+       <p>最初同时试过数字、分隔符和单位。复盘时拆开来比，看看下一格能排除哪种写法。选「95kg」看看字母 g 向下伸出的笔画，再选「95/4」看看斜杠和下一位数字。</p>
+       <div class="seg" id="pairUnitTabs" role="group" aria-label="选择接在 95 后的字符"><button aria-pressed="true">95kg</button><button aria-pressed="false">95/4</button></div>
+       <div id="unitExample">95<em>kg</em></div>
+     </div>
+     <div>
+      <div class="lens-eq"><div><strong id="unitInput"></strong>原图绿值</div><b>−</b><div><strong id="unitPred"></strong>模拟绿值</div><b>＝</b><div><strong id="unitDiff"></strong>绿值差</div></div>
+      <p id="unitNote" aria-live="polite"></p>
+      <p>只比较白框中的单格，两种写法里「95/4」更接近。这还不能确定 95 的单位或用途，后面的数字还要继续检验。</p>
+     </div>
+   </div>
+   <p class="pair-foot" id="pairFoot">误差怎么算？把框内每格的模拟绿值减去原图绿值，分别平方再相加。分数越小，越接近原图。两步取的格数不同，只在同一步里比较分数。</p>
+   <button class="textlink" id="pairNext"></button>
+  </div>
+ </div>
+ <script id="pairData" type="application/json">{{pairData}}</script>
+</div>
+
+<div class="digits reveal">
+ <div class="digit-intro"><div class="kicker mutek">最后一位的悬念</div><h3>是 <em>3</em>，还是 <em>5</em>？</h3>
+ <p>先挑一个数字位置，再试着换成 0 到 9。每次只改一位，把第一行 66 格的绿值差分别平方再相加。柱子越短，整行越接近原图。</p>
+ <div class="code-line" id="numbers" aria-label="待检验的第一行数字"></div>
+ <button class="textlink" data-read="8">查看斜杠和字宽的影响 <svg><use href="#out"/></svg></button>
+ </div>
+ <div class="chart">
+ <div class="maplabel">第一行绿值差平方和<span id="digit-pos"></span></div>
+ <div id="bars" role="group" aria-label="尝试替换为 0 到 9"></div>
+ <div id="score" aria-live="polite"></div>
+ </div></div>
+</section>
+<section id="reveal" class="chapter">
+ <div class="wide result">
+ <div class="kicker">04 <span></span> THE REVEAL</div>
+ <h2>最后交出的两行字。</h2>
+ <div class="answer reveal">
+ <div class="bar"><div class="mono">OUTPUT　/　02 LINES</div><button id="replay"><svg><use href="#restart"/></svg>重播揭晓</button></div>
+ <div id="answerText"><p>高位下拉 95/43 14/14/14</p><p>第一组有点吃力，不过总体还好。第二组比较吃力了，其实有点勉强。第三组非常吃力，非常勉强，好吃力啊。</p></div>
+ <div class="confirmation"><i></i>原作者随后确认，全部猜对。</div>
+ </div>
+ <div class="receipt"><div><div class="kicker mutek">交卷时　/　主助手保留的疑问</div><p id="doubt"></p></div><div><div class="kicker">下一条消息　/　原作者核对</div><p id="verification"></p></div></div>
+ <div class="summary reveal"><div><div class="number">187</div><h4>个非背景采样格</h4><p>抽取 222 格，去掉 35 格背景。<br>从 0 到 255，绿值相差 1 的例子是 162 和 163。</p></div>
+ <div class="ledger">
+ <div class="ledger-title"><span><i></i>170 格完全相同</span><span><i class="amber"></i>17 格绿值差 1</span></div>
+ <div id="matrix" role="img" aria-label="187个样本按采样顺序排列，170格完全相同，17格偏差为1"></div>
+ <div class="slider"><label for="pick">查看采样格</label><input id="pick" type="range" min="1" max="187" value="11"><output id="gridNo" class="mono"></output></div>
+ <div id="point" class="mono"></div>
+ </div></div>
+ <p class="caveat">颜色接近，说明这段文字能解释这张图。真正验证文字的是原作者的回执。这些数字不能换算成其他图片的识字准确率。</p>
+ <div class="results-actions"><button class="textlink" data-read="10">查看全部统计 <svg><use href="#out"/></svg></button><button class="textlink" id="csv">导出 222 格数据 <svg><use href="#save"/></svg></button></div>
+ </div>
+</section>
+<section id="lens" class="chapter wide" aria-labelledby="lensTitle">
+ <div class="kicker">FILM NOTES <span></span> 影片图解</div>
+ <div class="heading"><h2 id="lensTitle">回到原图，<br>看懂<em>这三幕。</em></h2><p>每一幕都从同一张截图出发。点选下面的时间，找出讲解指的是哪一段、哪一格。框线只用来指示位置，原图保留了当时的颜色。</p></div>
+ <div class="lens-panel">
+  <div class="lens-tabs" id="lensTabs" role="group" aria-label="选择图解时间">
+    <button aria-pressed="true"><small></small>三组的位置</button>
+    <button aria-pressed="false"><small></small>右侧 58 格</button>
+    <button aria-pressed="false"><small></small>绿值差 1</button>
+  </div>
+  <div class="lens-inner">
+   <div class="lens-start"><h4 id="lensQuestion"></h4><button id="lensPlay" class="textlink"><svg viewBox="0 0 24 24"><path d="M6 4 20 12 6 20z" fill="currentColor"/></svg><span></span></button></div>
+   <div class="lens-map">
+    <img alt="原始截图，两行绿色像素块" width="1420" height="112" src="{{input}}">
+    <div id="lensRegion"></div>
+   </div>
+   <div id="lensLocate">
+    <div role="group" aria-label="在原图上定位" id="lensGroups"><button aria-pressed="false">第一组</button><button aria-pressed="true">第二组</button><button aria-pressed="false">第三组</button></div>
+    <div id="lensDetail"><div id="lensClose"><img alt="选中位置放大" width="1420" height="112" src="{{input}}"><div id="lensFocus"></div></div><div id="lensWords" aria-live="polite"></div></div>
+    <div id="lensVariants" hidden>
+      <div id="lensAlt" role="group" aria-label="在同一处比较候选词"></div>
+      <div id="lensSample" aria-live="polite"></div>
+    </div>
+    <p class="lens-note" id="lensHint"></p>
+   </div>
+   <div id="lensShift" hidden>
+    <div class="lens-stats"><div><strong id="lensTally"></strong> / 58 格的绿值相同</div><div role="group" aria-label="调整候选图的取样方法" class="seg" id="lensMethods"><button aria-pressed="false">原位</button><button aria-pressed="true">右移 2 像素</button><button aria-pressed="false">按位置混合</button></div></div>
+    <div class="lens-strip"><img alt="右侧取样区放大，29 列两排" width="1420" height="112" src="{{input}}"><div id="lensPointer"></div></div>
+    <div id="lensCells" aria-hidden="true"></div>
+    <div class="lens-legend"><span>亮格为绿值相同，空框为不同</span><span>上、下各 29 格，包含背景</span></div>
+    <div class="slider"><label for="lensProbe">查看单格</label><input id="lensProbe" type="range" min="0" max="57" value="0"><output id="lensXY" class="mono"></output></div>
+    <p class="lens-note" id="lensReadout" aria-live="polite"></p>
+   </div>
+   <div id="lensUnit" hidden>
+    <div class="lens-eq"><div><strong>163</strong>模拟绿值</div><b>−</b><div><strong>162</strong>原图绿值</div><b>＝</b><div><strong>1</strong>相差的数值</div></div>
+    <p class="lens-note">在 0 到 255 的绿色通道刻度上，162 和 163 正好相邻。全图剔除纯背景后剩下 187 个采样点，170 个绿值相同，另外 17 个都相差 1。这里数的是颜色，无法直接换算成猜对了多少字。</p>
+    <button class="textlink" id="lensToSample">在 187 个点中查看这一格 <svg viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <div class="cut-jumps"><span>继续动手验证</span><a href="#marksTest">00:49　标点和字距 ↗</a><a href="#edgeTest">01:12　首字补充实验 ↗</a><a href="#matchTest">01:29　第四个字 ↗</a><a href="#pairTest">03:02　数字后面接什么 ↗</a></div>
+<script id="lensData" type="application/json">{{lensData}}</script>
+</section>
+
+<section class="wide" id="duo-note" aria-labelledby="duoHeading"><div><div class="kicker">下篇 <span></span> 制作手记</div><h3 id="duoHeading">交卷之后，<br><em>我又接到新任务。</em></h3><p>他想让第一次看到这张图的人，也能看懂我怎么猜字。我先写下经过，再做互动网页。拍成影片后，他边看边报时间，我一段一段改。</p><div class="duo-links"><button class="textlink" data-read="22" id="duoNotes">读制作手记 <svg aria-hidden="true"><use href="#out"/></svg></button><button class="textlink" id="duoPrompts">看第 11 条委托 <svg aria-hidden="true"><use href="#out"/></svg></button><a class="duo-download" href="https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4" target="_blank" rel="noopener noreferrer">下载 1080p <svg aria-hidden="true"><use href="#save"/></svg></a></div></div><div class="duo-list" aria-label="下篇章节"><button data-duo-play="15"><time>04:51</time><span>答案之后</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="16"><time>05:09</time><span>先把经过写下来</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="17"><time>05:29</time><span>让观众亲手试一次</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="18"><time>05:48</time><span>从网页到影片</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="19"><time>06:06</time><span>听一遍，再录一遍</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="20"><time>06:24</time><span>十五个什么</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="21"><time>06:44</time><span>把顺序改回来</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button>
+<button data-duo-play="22"><time>07:05</time><span>把实验交给下一位</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20z" fill="currentColor" stroke="none"/></svg></button></div></section>
+<section class="chapter wide" id="making">
+ <div class="kicker">05 <span></span> BEHIND THE SCENES</div>
+ <div class="time-line"><div><div class="clock">10<span>:</span>27</div><div class="smallcap">分　／　秒　　原作者记录的实验耗时</div></div>
+ <div><h3>这次，人做了什么？</h3><p>原作者先把答案保留在自己手里，让 AI 独立交卷，再公开核对。这里的耗时来自原作者的记录，只涵盖第一次文字推断。</p></div></div>
+ <div class="folds">
+ <details open><summary><span>01</span>谁负责哪部分工作？</summary>
+ <div class="trio"><div><b>主助手</b><p>读图、测试字体、拟合采样位置，把两条调查线的候选放回整图，交出完整文字。</p></div><div><b>版式子智能体</b><p>从疑似标点检验字距。回到首行后，组合数字和分隔符，找到训练项目与次数。</p></div><div><b>边缘子智能体</b><p>沿打码边界找到残迹，修正 30 像素的初判，与另一支线分别提出「第一」。</p></div></div></details>
+ <details><summary><span>02</span>这次复盘如何做成网页？</summary><div class="trio"><div><b>先把证据写清</b><p>原作者要求先有 Markdown。一名助手逐点复核数据，另一名整理事件顺序，主助手核对候选和用户回执。</p></div><div><b>再把判断做成互动</b><p>封面从方块回到示范字「线索」。原图单独保留，可核对颜色和标点位置。字形、替字检验、逐格比较都读取复算结果。</p></div><div><b>按反馈补上讲解</b><p>作者看完初版，希望新观众也能理解每个判断。第二版加入横画、字格交叠与试错演示，另配一支解说视频。</p></div></div><button class="textlink" data-read="22">阅读双篇版手记 <svg><use href="#out"/></svg></button></details>
+ <details><summary><span>03</span>为什么别的马赛克可能读不出来？</summary><p>这张图有纯色背景、规则网格、少量未遮住的笔画和反复出现的词。本机字体恰好吻合。换字体、再次压缩或把边缘完全遮住，都可能失去这些线索。要保密的文字应直接裁掉或用完全不透明的纯色覆盖，再导出扁平图片并检查。</p></details>
+ </div>
+ <div class="wrapup"><button class="cta" data-read="0">阅读公开记录 <svg><use href="#out"/></svg></button><button id="stageMd" class="quick">保存 Markdown <svg><use href="#save"/></svg></button><button class="quick film-button">观看解说 <svg><use href="#out"/></svg></button></div>
+</section>
+<section id="archive" class="chapter"><div class="wide">
+ <div class="kicker">06 <span></span> FIELD NOTES</div>
+ <div class="notebook">
+  <div class="heading"><h2>他们当时，<br><em>说了什么？</em></h2><p>这里选取了作者十一条消息中的片段，依次是实验、建站、成片、修改和发布。「全部节点」还收录了 AI 的进度与交卷记录。</p></div>
+  <div class="file-browser" id="archiveBrowser">
+   <div class="file-left"><div class="seg" id="roleMode" role="group" aria-label="存档筛选"><button aria-pressed="true">作者提示词</button><button aria-pressed="false">全部节点</button></div>
+    <div id="eventList" class="file-list" role="group" aria-label="按顺序选择记录"></div>
+    <select id="eventSelect" class="browse-select" aria-label="按顺序选择记录"></select>
+    <button class="textlink" id="getSession">导出节选 JSON <svg><use href="#save"/></svg></button>
+   </div>
+   <div class="file-right">
+    <div class="pager"><span id="eventCounter" class="mono"></span><button class="icon" id="evtPrev" aria-label="上一条消息">←</button><button class="icon" id="evtNext" aria-label="下一条消息">→</button></div>
+    <h4 id="eventHeading"></h4>
+    <div id="eventBody" tabindex="0"></div>
+    <div class="smallcap" id="evtNote"></div>
+   </div>
+  </div>
+ </div>
+ <div class="decisions">
+  <div class="heading"><h2>判断的<em>依据。</em></h2><p>这里按问题重新整理实验记录。选择一处，查看实测线索、排除方法、可以得出的结论和限制。可导出给下一位 AI 查阅。</p></div>
+  <div class="file-browser" id="decisionBrowser">
+   <div class="file-left"><div id="decisionList" class="file-list" role="group" aria-label="选择依据"></div>
+    <select id="decisionSelect" class="browse-select" aria-label="选择判断依据"></select>
+    <button class="textlink" id="getDecisions">导出判断依据 JSON <svg><use href="#save"/></svg></button></div>
+   <div class="file-right">
+    <div class="pager"><span id="decisionCounter" class="mono"></span><button class="icon" id="stepPrev" aria-label="上一个判断">←</button><button class="icon" id="stepNext" aria-label="下一个判断">→</button></div>
+    <h4 id="decisionTitle"></h4><dl id="decisionBody"></dl>
+    <div class="smallcap" id="stepNote"></div>
+   </div>
+  </div>
+ </div>
+ <div class="trace-actions"><button id="traceRecord" class="textlink" data-read="22">双篇版制作手记与完整台词 <svg><use href="#out"/></svg></button></div><div class="closing"><h3>把整个过程带走。</h3><div class="actions"><button class="cta" data-read="0">阅读公开记录 <svg><use href="#out"/></svg></button><button class="quick" id="getMd">保存 Markdown <svg><use href="#save"/></svg></button><button class="quick film-button">观看解说 <svg><use href="#out"/></svg></button></div></div>
+</div></section>
+</main>
+<footer><div class="wide"><span class="mono">PIXEL TRACE　/　01</span><span>交互复盘 · 动画为示意</span><a href="#intro">回到顶部 ↑</a></div></footer>
+<div id="playbar" hidden>
+ <div><button id="back" aria-label="上一幕">←</button><span id="sceneNow" class="mono" aria-live="polite"></span><button id="forward" aria-label="下一幕">→</button></div>
+ <button id="endShow">退出演示 <svg><use href="#x"/></svg></button></div>
+<dialog id="reader"><div class="reader-head"><span class="mono">PIXEL TRACE <em>/</em> 工作记录</span><button class="icon" aria-label="关闭记录" id="close"><svg><use href="#x"/></svg></button></div>
+<div id="reader-layout"><aside><select id="chapter-select" aria-label="选择记录章节"></select><div id="toc"></div></aside><div id="article-wrap"><article id="article">{{article}}</article></div></div></dialog>
+<dialog id="cinema" aria-label="观看解说视频">
+ <div class="reader-head"><span>马赛克下，还有字吗？　<em id="filmEdition">07:27　/　双篇版</em></span><button class="icon" aria-label="关闭视频" id="closeFilm"><svg><use href="#x"/></svg></button></div>
+ <video playsinline controls preload="none" id="movie" aria-label="马赛克下的文字解说视频"></video>
+ <div id="watchTools" hidden>
+  <select id="watchChapter" aria-label="按时间跳转至影片章节"></select>
+  <button type="button" id="watchTry">动手验证这一章 ↗</button>
+  <button type="button" id="watchText">导出解说稿</button><a class="duo-download" href="https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4" target="_blank" rel="noopener noreferrer">下载 1080p <svg aria-hidden="true"><use href="#save"/></svg></a>
+ </div>
+ <div id="movieFallback" hidden><h4>影片还没加载。</h4><p>可以下载 1080p 影片，再点「选择视频」打开。影片已有字幕，也可以直接浏览互动页。</p><label class="cta">选择视频<input id="openMovie" type="file" accept="video/*"></label><a class="duo-download" href="https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4" target="_blank" rel="noopener noreferrer">下载 1080p <svg aria-hidden="true"><use href="#save"/></svg></a></div>
+</dialog>
+<script id="watchData" type="application/json">{{watchData}}</script>
+<script id="retests" type="application/json">{{retests}}</script>
+<script id="session" type="application/json">{{session}}</script>
+<script id="decisions" type="application/json">{{decisions}}</script>
+<noscript>请在浏览器中启用 JavaScript 来体验互动内容。完整结论也在本页「揭晓」一节。</noscript>
+<script id="data" type="application/json">{{data}}</script>
+<script id="md" type="application/json">{{md}}</script>
+<script>{{scan}}(()=>{
+'use strict';
+{{scripts}}})();
+</script>
+</body></html>
