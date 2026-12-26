@@ -15,6 +15,16 @@
 createScan($('object'),$('scanCanvas'),$('wipe'))
 // Seek buttons work for a bundled video and for a user-selected offline copy.
 {
+ // Pass the current position to Bilibili, without embedding a remote player.
+ const bili=$('watchBili'),startURL=$('biliHome').href;
+ function setBiliTime(){
+   const seconds=Math.floor(movie.currentTime||0);
+   bili.href=seconds>0?startURL+'?t='+seconds:startURL;
+   bili.title='在 B 站观看 · '+watchAt(seconds)
+ }
+ movie.addEventListener('timeupdate',setBiliTime);
+ movie.addEventListener('seeked',setBiliTime);
+ bili.addEventListener('click',()=>{setBiliTime();movie.pause()});
  const split = 15;
  const update = () => {
    const i = Math.max(0,filmChapters.findLastIndex(c=>c.start<=movie.currentTime+.005));

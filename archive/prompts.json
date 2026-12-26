@@ -25,7 +25,14 @@
     ],
     "website": "https://jazzwind.github.io/beneath-the-mosaic/",
     "project": "https://github.com/Jazzwind/beneath-the-mosaic",
-    "film": "https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4"
+    "film": "https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4",
+    "bilibili": {
+      "bvid": "BV1jwSjzSEDw",
+      "url": "https://www.bilibili.com/video/BV1jwSjzSEDw/",
+      "title": "我把两行字打了马赛克，AI 连数字都猜对了",
+      "publishedAt": "2026-12-26T15:14:16+08:00",
+      "descriptionChapters": 9
+    }
   },
   "events": [
     {

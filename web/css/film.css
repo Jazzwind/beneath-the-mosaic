@@ -78,4 +78,33 @@
 }
 @media(max-width:345px){#intro .duo-next svg{display:none}#intro .duo-actions .cta{gap:5px;padding:0 11px}#duo-note h3{font-size:28px}}
 .showing #duo-note{display:none!important}
+/* The Bilibili link opens only on request. Keep the four navigation items on one line. */
+.bili-film{display:inline-flex;align-items:center;gap:6px;color:var(--g);font-size:14px;font-weight:600;white-space:nowrap}
+.bili-film svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#intro .bili-film{color:var(--g);font-weight:600}
+#intro .bili-film svg{width:17px;height:17px}
+#intro .duo-links a{white-space:nowrap}
+#intro .bili-film:hover,.bili-film:hover{color:#fff}
+.bili-film:focus-visible{outline:2px solid #afd1ff;outline-offset:4px}
+#movieFallback .bili-film{margin:16px 14px 0}
+@media(max-width:1100px){
+ #intro .duo-links{gap:14px}
+ #intro .duo-links a+a::before{margin-right:6px}
+}
+@media(max-width:850px){
+ #intro .duo-links{gap:clamp(7px,2.6vw,14px)}
+ #intro .duo-links a{gap:5px}
+ #intro .duo-links a+a::before{margin-right:clamp(1px,1vw,6px)}
+ #intro .duo-links a:not(.bili-film) svg{display:none}
+}
+@media(max-width:760px){
+ #watchTools:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+ #watchTools select{grid-column:1/-1;width:100%}
+ #watchTools button,#watchTools a{font-size:13px;justify-self:start;padding:4px 0}
+ #watchTools #watchText,#watchTools .duo-download{justify-self:end}
+}
+@media(max-width:375px){
+ #intro .duo-links a+a::before{display:none}
+ #intro .duo-links{gap:0;justify-content:space-between;max-width:300px}
+}
 @media print{#duo-note,#watchTools,.duo-actions,.duo-links{display:none}}

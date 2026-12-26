@@ -104,7 +104,12 @@ def build():
     image_samples(records["data"])
     image = "data:image/png;base64," + base64.b64encode(SOURCE.read_bytes()).decode("ascii")
     values = {key: inline_json(value) for key, value in records.items()}
+    bili = records["session"]["readingGuide"]["bilibili"]
+    if not re.fullmatch(r"BV[A-Za-z0-9]{10}", bili["bvid"]) or bili["url"] != f'https://www.bilibili.com/video/{bili["bvid"]}/':
+        raise ValueError("Bilibili URL and BV ID must refer to the same video")
     values.update(
+        biliUrl=html.escape(bili["url"], quote=True),
+        biliTitle=html.escape(bili["title"], quote=True),
         input=image,
         article=article(records["md"], image),
         styles=bundle("css", STYLES).replace("{{input}}", image),

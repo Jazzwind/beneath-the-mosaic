@@ -2,7 +2,7 @@
 
 **一张打过马赛克的截图，能猜出里面的两行字吗？**
 
-[打开互动实验](https://jazzwind.github.io/beneath-the-mosaic/)　·　[观看 07:27 双篇影片](https://jazzwind.github.io/beneath-the-mosaic/media/film.mp4)　·　[阅读实验档案](实验档案.md)　·　[自己试一次](交付/复现实验提示词.md)
+[B 站正片《我把两行字打了马赛克，AI 连数字都猜对了》](https://www.bilibili.com/video/BV1jwSjzSEDw/)　·　[打开互动实验](https://jazzwind.github.io/beneath-the-mosaic/)　·　[观看 07:27 双篇影片](https://jazzwind.github.io/beneath-the-mosaic/media/film.mp4)　·　[阅读实验档案](实验档案.md)　·　[自己试一次](交付/复现实验提示词.md)
 
 [![马赛克下，还有字吗？点击打开互动实验](assets/cover.jpg)](https://jazzwind.github.io/beneath-the-mosaic/)
 
@@ -34,11 +34,12 @@
 
 | 从哪里开始 | 能看到什么 |
 | --- | --- |
+| [B 站完整版](https://www.bilibili.com/video/BV1jwSjzSEDw/) | [04:13 揭晓两行字](https://www.bilibili.com/video/BV1jwSjzSEDw/?t=253) · [04:51 看制作经过](https://www.bilibili.com/video/BV1jwSjzSEDw/?t=291) · [06:24 一句追问，画面重做](https://www.bilibili.com/video/BV1jwSjzSEDw/?t=384) |
 | [上篇 · 猜字实验](https://jazzwind.github.io/beneath-the-mosaic/media/part-1.mp4)　04:51 | 从标点推测字距，比较 6,763 个汉字，最后核对数字 |
 | [下篇 · 答案之后](https://jazzwind.github.io/beneath-the-mosaic/media/part-2.mp4)　02:36 | 作者的反馈怎样改变网页、配音和剪辑。片尾可以做一次换字小测 |
 | [双篇版](https://jazzwind.github.io/beneath-the-mosaic/media/film.mp4)　07:27 | [04:13 看交卷](https://jazzwind.github.io/beneath-the-mosaic/media/film.mp4#t=253) · [04:51 简述制作经过](https://jazzwind.github.io/beneath-the-mosaic/media/film.mp4#t=291) · [下载 1080p](https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4) |
 
-[下载完整项目 ZIP](https://github.com/Jazzwind/beneath-the-mosaic/archive/refs/heads/main.zip)，解压后双击 `index.html`，保留同级的 `media` 目录即可离线观看。网页内有 23 个影片跳转点，B 站投稿版按 9 个主题分段。[查看时间对照](交付/双平台发布/章节对照.md)。
+[下载完整项目 ZIP](https://github.com/Jazzwind/beneath-the-mosaic/archive/refs/heads/main.zip)，解压后双击 `index.html`，保留同级的 `media` 目录即可离线观看。网页播放器有 23 个跳转点，点「转到 B 站」可以把当前播放位置带到视频链接里。B 站简介按 9 个主题分段。[查看时间对照，按镜头跳转](交付/双平台发布/章节对照.md)。
 
 ## 在自己电脑上复算
 

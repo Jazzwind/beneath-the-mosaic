@@ -19,7 +19,7 @@ $('watchTry').onclick=()=>{
 };
 $('watchText').onclick=()=>{
  const parts=filmChapters.map(c=>'## '+watchAt(c.start)+'　'+c.title+'\n\n'+c.cues.map(q=>'- '+watchAt(q.start)+'　'+q.text).join('\n'));
- save('AI-双篇版-解说与时间码.md',['# 马赛克下，还有字吗？',...parts].join('\n\n'),'text/markdown;charset=utf-8')
+ save('AI-双篇版-解说与时间码.md',['# 马赛克下，还有字吗？','[B 站正片]('+$('biliHome').href+') · [从 04:51 看制作篇]('+$('biliHome').href+'?t=291)',...parts].join('\n\n'),'text/markdown;charset=utf-8')
 };
 function loadMovie(){
  movie.hidden=false;$('movieFallback').hidden=true;

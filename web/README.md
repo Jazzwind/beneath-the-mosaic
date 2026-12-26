@@ -2,6 +2,10 @@
 
 想直接体验实验，打开[在线页面](https://jazzwind.github.io/beneath-the-mosaic/)或双击仓库根目录的 `index.html`。网页不需要服务器。点开影片时播放器会读取相邻目录中的 `media/film.mp4`。
 
+首页的「B 站看正片」打开[作者发布的视频](https://www.bilibili.com/video/BV1jwSjzSEDw/)。播放器内的「转到 B 站」会暂停本地影片，并在链接中附上当前秒数。页面不预加载站外播放器，离线时可照常看本地影片。
+
+视频标题、BV 号和地址在 [archive/prompts.json](../archive/prompts.json) 的 `readingGuide.bilibili` 中。构建脚本会核对 BV 号和链接，再生成首页、播放器和加载失败提示里的入口。换片后还应检查 [实验档案](../实验档案.md)、[章节对照](../交付/双平台发布/章节对照.md)和解说稿里的时间点。
+
 ## 从零重建
 
 在仓库根目录使用 Python 3.10 或更新版本。安装 Pillow 后就可以离线构建，不需要另装 JavaScript 工具。
