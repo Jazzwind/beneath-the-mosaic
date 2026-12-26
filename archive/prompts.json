@@ -32,6 +32,18 @@
       "title": "我把两行字打了马赛克，AI 连数字都猜对了",
       "publishedAt": "2026-12-26T15:14:16+08:00",
       "descriptionChapters": 9
+    },
+    "xiaohongshu": {
+      "guess": {
+        "label": "猜字篇",
+        "title": "我把两行字打了码，AI全猜对了",
+        "url": "https://xhslink.com/o/89inpIKMGL4"
+      },
+      "making": {
+        "label": "制作篇",
+        "title": "这条AI视频，我为什么让它重剪？",
+        "url": "https://xhslink.com/o/3sZnIko7ldL"
+      }
     }
   },
   "events": [

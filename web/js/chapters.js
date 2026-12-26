@@ -26,6 +26,20 @@ createScan($('object'),$('scanCanvas'),$('wipe'))
  movie.addEventListener('seeked',setBiliTime);
  bili.addEventListener('click',()=>{setBiliTime();movie.pause()});
  const split = 15;
+ // Each RedNote edit starts at zero. Select the relevant note, not a time offset.
+ const redNote=$('watchXhs');
+ function selectShort(){
+   const target=$(movie.currentTime>=filmChapters[split].start?'xhsMaking':'xhsGuess');
+   if(redNote.href===target.href)return;
+   redNote.href=target.href;
+   redNote.title=target.title;
+   const label=target.getAttribute('aria-label');
+   redNote.setAttribute('aria-label',label);
+   redNote.firstChild.textContent=label;
+ }
+ movie.addEventListener('timeupdate',selectShort);
+ movie.addEventListener('seeked',selectShort);
+ redNote.addEventListener('click',()=>{selectShort();movie.pause()});
  const update = () => {
    const i = Math.max(0,filmChapters.findLastIndex(c=>c.start<=movie.currentTime+.005));
    if(document.activeElement!==watchMenu)watchMenu.value=String(i);

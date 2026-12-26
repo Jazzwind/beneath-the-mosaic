@@ -4,6 +4,10 @@
 
 试着重绘第 345 秒。网页里的“组”换成了“次”，对照格里的绿值从 146 变成 171。再看第 403 秒，右边的 58 格里有哪些位置打上了勾？这两个镜头分别使用公开网页的截图和逐格测量数据。它们共用同一份[章节与字幕时间轴](../archive/timeline.json)。
 
+小红书分篇 · [猜字篇](https://xhslink.com/o/89inpIKMGL4) · [制作篇](https://xhslink.com/o/3sZnIko7ldL)
+
+两条短片分别有自己的时间轴。对照[猜字篇](../archive/part-1.json)或[制作篇](../archive/part-2.json)时从本篇 00:00 起算。下文的渲染时间取自双篇完整版。
+
 ## 从一个镜头开始
 
 准备 Node.js 20 或更新版本、npm、带 libx264 和 AAC 的 FFmpeg，确保 `ffmpeg` 与 `ffprobe` 都可从终端运行。原片在 Windows 上使用微软雅黑和 Segoe UI。其他系统可以安装 Noto Sans CJK SC、思源黑体或使用苹方。字体替换会改变字间距，第 6 章的字体试排也可能与原片不同。

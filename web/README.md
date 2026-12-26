@@ -6,6 +6,10 @@
 
 视频标题、BV 号和地址在 [archive/prompts.json](../archive/prompts.json) 的 `readingGuide.bilibili` 中。构建脚本会核对 BV 号和链接，再生成首页、播放器和加载失败提示里的入口。换片后还应检查 [实验档案](../实验档案.md)、[章节对照](../交付/双平台发布/章节对照.md)和解说稿里的时间点。
 
+小红书分篇 · [猜字篇](https://xhslink.com/o/89inpIKMGL4) · [制作篇](https://xhslink.com/o/3sZnIko7ldL)
+
+小红书的两条链接和标题保存在 `readingGuide.xiaohongshu` 中，`guess` 对应猜字篇，`making` 对应制作篇。播放器按第 16 章的起点切换笔记。分篇重新剪过，各自从零计时，因此只传笔记链接。点击链接会暂停本页影片。打开小红书时可能需要登录。
+
 ## 从零重建
 
 在仓库根目录使用 Python 3.10 或更新版本。安装 Pillow 后就可以离线构建，不需要另装 JavaScript 工具。

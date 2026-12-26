@@ -107,6 +107,15 @@ def build():
     bili = records["session"]["readingGuide"]["bilibili"]
     if not re.fullmatch(r"BV[A-Za-z0-9]{10}", bili["bvid"]) or bili["url"] != f'https://www.bilibili.com/video/{bili["bvid"]}/':
         raise ValueError("Bilibili URL and BV ID must refer to the same video")
+    xhs = records["session"]["readingGuide"]["xiaohongshu"]
+    if xhs["guess"]["url"] == xhs["making"]["url"]:
+        raise ValueError("The two short films need different links")
+    for key in ("guess", "making"):
+        note = xhs[key]
+        if not re.fullmatch(r"https://xhslink\.com/o/[a-zA-Z0-9_-]+", note["url"]):
+            raise ValueError(f"Check the RedNote link for {key}")
+        values[key + "Url"] = html.escape(note["url"], quote=True)
+        values[key + "Title"] = html.escape(note["title"], quote=True)
     values.update(
         biliUrl=html.escape(bili["url"], quote=True),
         biliTitle=html.escape(bili["title"], quote=True),
