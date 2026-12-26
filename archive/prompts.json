@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 7,
+  "title": "马赛克下，还有字吗？ · 公开摘录",
+  "language": "zh-CN",
+  "telemetry": {
+    "source": "user_reported",
+    "independentlyVerified": false,
+    "scope": "第一次猜字",
+    "elapsedSeconds": 627
+  },
+  "purpose": "十一条提问和反馈的节选。保留首轮五条进度消息、提交的答案和当时的疑问。作者在下一条消息确认文字全部猜对。",
+  "readingGuide": {
+    "canonicalUserEvents": [
+      "input",
+      "confirmation_and_brief",
+      "location",
+      "revision_and_video",
+      "narration_revision",
+      "voice_sample_consent",
+      "voice_library_consent",
+      "lens_review",
+      "cut_review",
+      "trace_review",
+      "duo_review"
+    ],
+    "website": "https://jazzwind.github.io/beneath-the-mosaic/",
+    "project": "https://github.com/Jazzwind/beneath-the-mosaic",
+    "film": "https://github.com/Jazzwind/beneath-the-mosaic/releases/download/v1.0.0/beneath-the-mosaic-1080p.mp4"
+  },
+  "events": [
+    {
+      "id": "input",
+      "role": "user",
+      "text": "我听说你能直接通过马赛克想办法判断出这是什么文字。你现在给我演示一遍。这是我刚刚把我的一段文字打了马赛克，你尝试一下。",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "progress-1",
+      "role": "assistant",
+      "text": "我会先检查原图里还保留了哪些像素信息，再试着用候选文字复现马赛克，看看能推断到什么程度。"
+    },
+    {
+      "id": "progress-2",
+      "role": "assistant",
+      "text": "第二行有六处空隙，上半格是纯背景，下半格还留着小点，像中文标点。按每字 28 像素排，六处都能对上。开头我先猜「第一」，接下来会拿它和其他候选逐格比。"
+    },
+    {
+      "id": "progress-3",
+      "role": "assistant",
+      "text": "我已经拼出一句很像原文的候选了，第二行开头是「第一组有点吃力，」。其中「有」最有把握，在比对的 6,763 个汉字里，只有它的笔画顶端和那几个漏出的像素吻合。我会继续核对后面的分句。"
+    },
+    {
+      "id": "progress-4",
+      "role": "assistant",
+      "text": "第二行已经能连成完整的训练记录了，第一行前四个字也和「高位下拉」吻合。后面像是重量和次数，我会把数字、单位和分隔符一起比对，避免只凭常见的训练格式补全。"
+    },
+    {
+      "id": "progress-5",
+      "role": "assistant",
+      "text": "两行都拼出来了。我会用 Visualize 做个对照演示，选几个容易混淆的字和数字，看看换掉一个以后，哪些色块会和原图对不上。"
+    },
+    {
+      "id": "submission",
+      "role": "assistant",
+      "lines": [
+        "高位下拉 95/43 14/14/14",
+        "第一组有点吃力，不过总体还好。第二组比较吃力了，其实有点勉强。第三组非常吃力，非常勉强，好吃力啊。"
+      ],
+      "note": "我对这次结果相当有把握，不过仍无法保证原文唯一，尤其是 95/43 中最后那个数字。"
+    },
+    {
+      "id": "confirmation_and_brief",
+      "role": "user",
+      "text": "先做成Markdown，然后再做成网页。",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "location",
+      "role": "user",
+      "text": "然后以 AI-开头",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "revision_and_video",
+      "role": "user",
+      "text": "我希望你能直接做成一个视频，有解说、有讲解，然后有背景音乐，有整个动画动效",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "narration_revision",
+      "role": "user",
+      "text": "我希望听起来像一个真人在给观众讲这个故事，普通话标准一点，语气、停顿都自然一点。",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "voice_sample_consent",
+      "role": "user",
+      "text": "可以使用这个普通的普通话女生音色",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "voice_library_consent",
+      "role": "user",
+      "text": "建一个专门用来存放这个语音的地方",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "lens_review",
+      "role": "user",
+      "text": "我都不知道是十五个什么东西，五十个什么东西",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "cut_review",
+      "role": "user",
+      "text": "就你，因为汉字这么多，那瞎猜吗？",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "trace_review",
+      "role": "user",
+      "text": "我希望你能够直接就是一上来就是先是马赛克，然后把它清成实际的文字。",
+      "note": "作者提示词节选"
+    },
+    {
+      "id": "duo_review",
+      "role": "user",
+      "text": "以你的视角来描述你是怎么怎么一步步把这些东西整理成一个完整的供其他人观看的视频内容的。",
+      "note": "作者提示词节选"
+    }
+  ]
+}

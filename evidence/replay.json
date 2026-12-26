@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "scope": "第二版已知全文后的对照复算。初次猜测时没有这些补测统计。",
+  "units": {
+    "edge": "y=53，先只查有墨迹的位置，再查字框全部 28 列。共 6768 项，绝对差总和小于 4。",
+    "shifts": "第二行 156 个绿值样本含背景。左侧 k=0…48 共 98 个，右侧 k=49…77 共 58 个。",
+    "baseline": "原候选在第二行全部 156 个绿值样本上的误差。",
+    "phrases": "只替换指定词组后，按原候选相同口径计分。",
+    "ambiguous": "中段「其实有」换成「其实帅」后，列出预测发生变化的全部坐标。"
+  },
+  "edge": [
+    {
+      "slot": 1,
+      "x0": 18,
+      "letter": "第",
+      "darkX": [
+        23,
+        24,
+        25,
+        35,
+        36,
+        37
+      ],
+      "observedLoss": [
+        30,
+        80,
+        80,
+        41,
+        80,
+        60
+      ],
+      "predictedLossAtDarkX": [
+        30.24,
+        80.64,
+        80.64,
+        40.32,
+        80.64,
+        60.48
+      ],
+      "totalAbs": 3.32,
+      "onlyDarkHits": 4,
+      "allHits": 4
+    },
+    {
+      "slot": 2,
+      "x0": 46,
+      "letter": "一",
+      "darkX": [],
+      "observedLoss": [],
+      "predictedLossAtDarkX": [],
+      "totalAbs": 0.0,
+      "onlyDarkHits": 6768,
+      "allHits": 2695
+    },
+    {
+      "slot": 3,
+      "x0": 74,
+      "letter": "组",
+      "darkX": [],
+      "observedLoss": [],
+      "predictedLossAtDarkX": [],
+      "totalAbs": 0.0,
+      "onlyDarkHits": 6768,
+      "allHits": 2695
+    },
+    {
+      "slot": 4,
+      "x0": 102,
+      "letter": "有",
+      "darkX": [
+        112,
+        113,
+        114
+      ],
+      "observedLoss": [
+        21,
+        50,
+        10
+      ],
+      "predictedLossAtDarkX": [
+        20.16,
+        50.4,
+        10.08
+      ],
+      "totalAbs": 1.32,
+      "onlyDarkHits": 1,
+      "allHits": 1
+    },
+    {
+      "slot": 5,
+      "x0": 130,
+      "letter": "点",
+      "darkX": [
+        142,
+        143,
+        144
+      ],
+      "observedLoss": [
+        21,
+        41,
+        30
+      ],
+      "predictedLossAtDarkX": [
+        20.16,
+        40.32,
+        30.24
+      ],
+      "totalAbs": 1.76,
+      "onlyDarkHits": 3,
+      "allHits": 3
+    },
+    {
+      "slot": 6,
+      "x0": 158,
+      "letter": "吃",
+      "darkX": [
+        173
+      ],
+      "observedLoss": [
+        30
+      ],
+      "predictedLossAtDarkX": [
+        30.24
+      ],
+      "totalAbs": 0.24,
+      "onlyDarkHits": 100,
+      "allHits": 33
+    },
+    {
+      "slot": 7,
+      "x0": 186,
+      "letter": "力",
+      "darkX": [
+        196,
+        197,
+        198
+      ],
+      "observedLoss": [
+        10,
+        41,
+        41
+      ],
+      "predictedLossAtDarkX": [
+        10.08,
+        40.32,
+        40.32
+      ],
+      "totalAbs": 1.44,
+      "onlyDarkHits": 2,
+      "allHits": 2
+    }
+  ],
+  "shifts": [
+    {
+      "method": "step_1_dx_0",
+      "left": {
+        "count": 98,
+        "exact": 25,
+        "maxAbs": 7,
+        "sumSquared": 675
+      },
+      "right": {
+        "count": 58,
+        "exact": 14,
+        "maxAbs": 12,
+        "sumSquared": 913
+      }
+    },
+    {
+      "method": "step_2_dx_0",
+      "left": {
+        "count": 98,
+        "exact": 58,
+        "maxAbs": 3,
+        "sumSquared": 123
+      },
+      "right": {
+        "count": 58,
+        "exact": 13,
+        "maxAbs": 10,
+        "sumSquared": 786
+      }
+    },
+    {
+      "method": "step_2_dx_2",
+      "left": {
+        "count": 98,
+        "exact": 22,
+        "maxAbs": 21,
+        "sumSquared": 2873
+      },
+      "right": {
+        "count": 58,
+        "exact": 15,
+        "maxAbs": 8,
+        "sumSquared": 435
+      }
+    },
+    {
+      "method": "weighted_neighbors",
+      "left": {
+        "count": 98,
+        "exact": 92,
+        "maxAbs": 1,
+        "sumSquared": 6
+      },
+      "right": {
+        "count": 58,
+        "exact": 50,
+        "maxAbs": 1,
+        "sumSquared": 8
+      }
+    }
+  ],
+  "baseline": {
+    "count": 156,
+    "exact": 142,
+    "maxAbs": 1,
+    "sumSquared": 14
+  },
+  "phrases": [
+    {
+      "original": "第一组",
+      "variant": "第一天",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 15,
+      "sumSquared": 412
+    },
+    {
+      "original": "第一组",
+      "variant": "第一周",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 6,
+      "sumSquared": 91
+    },
+    {
+      "original": "第一组",
+      "variant": "第一局",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 10,
+      "sumSquared": 168
+    },
+    {
+      "original": "第一组",
+      "variant": "第一段",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 8,
+      "sumSquared": 153
+    },
+    {
+      "original": "第一组",
+      "variant": "第一场",
+      "count": 156,
+      "exact": 139,
+      "maxAbs": 16,
+      "sumSquared": 283
+    },
+    {
+      "original": "第一组",
+      "variant": "第一眼",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 8,
+      "sumSquared": 132
+    },
+    {
+      "original": "第一组",
+      "variant": "第一次",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 25,
+      "sumSquared": 845
+    },
+    {
+      "original": "不过总体还好",
+      "variant": "不过还是可以",
+      "count": 156,
+      "exact": 129,
+      "maxAbs": 24,
+      "sumSquared": 1301
+    },
+    {
+      "original": "不过总体还好",
+      "variant": "不过还算轻松",
+      "count": 156,
+      "exact": 131,
+      "maxAbs": 17,
+      "sumSquared": 1121
+    },
+    {
+      "original": "比较吃力了",
+      "variant": "已经吃力了",
+      "count": 156,
+      "exact": 137,
+      "maxAbs": 19,
+      "sumSquared": 664
+    },
+    {
+      "original": "比较吃力了",
+      "variant": "有点吃力了",
+      "count": 156,
+      "exact": 136,
+      "maxAbs": 9,
+      "sumSquared": 264
+    },
+    {
+      "original": "其实有点勉强",
+      "variant": "确实有点勉强",
+      "count": 156,
+      "exact": 138,
+      "maxAbs": 12,
+      "sumSquared": 308
+    },
+    {
+      "original": "其实有点勉强",
+      "variant": "其实帅点勉强",
+      "count": 156,
+      "exact": 141,
+      "maxAbs": 1,
+      "sumSquared": 15
+    },
+    {
+      "original": "非常勉强",
+      "variant": "非常困难",
+      "count": 156,
+      "exact": 134,
+      "maxAbs": 19,
+      "sumSquared": 552
+    },
+    {
+      "original": "非常勉强",
+      "variant": "非常费劲",
+      "count": 156,
+      "exact": 134,
+      "maxAbs": 17,
+      "sumSquared": 790
+    },
+    {
+      "original": "非常勉强",
+      "variant": "非常辛苦",
+      "count": 156,
+      "exact": 135,
+      "maxAbs": 21,
+      "sumSquared": 1085
+    }
+  ],
+  "ambiguous": [
+    {
+      "x": 765,
+      "y": 76,
+      "observed": 182,
+      "有": 182,
+      "帅": 183
+    }
+  ]
+}
